@@ -1,0 +1,612 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 110;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		3804587530831685007780FA /* Kingfisher in Frameworks */ = {isa = PBXBuildFile; productRef = 3804587430831685007780FA /* Kingfisher */; };
+		38045878308316A8007780FA /* SnapKit in Frameworks */ = {isa = PBXBuildFile; productRef = 38045877308316A8007780FA /* SnapKit */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		38045846308314B9007780FA /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 38045827308314B8007780FA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3804582E308314B8007780FA;
+			remoteInfo = moviedb;
+		};
+		38045850308314B9007780FA /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 38045827308314B8007780FA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3804582E308314B8007780FA;
+			remoteInfo = moviedb;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		3804582F308314B8007780FA /* moviedb.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = moviedb.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		38045845308314B9007780FA /* moviedbTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = moviedbTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		3804584F308314B9007780FA /* moviedbUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = moviedbUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		38045855308314B9007780FA /* Exceptions for "moviedb" folder in "moviedb" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				App/Info.plist,
+			);
+			target = 3804582E308314B8007780FA /* moviedb */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		38045831308314B8007780FA /* moviedb */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				38045855308314B9007780FA /* Exceptions for "moviedb" folder in "moviedb" target */,
+			);
+			path = moviedb;
+			sourceTree = "<group>";
+		};
+		38045848308314B9007780FA /* moviedbTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = moviedbTests;
+			sourceTree = "<group>";
+		};
+		38045852308314B9007780FA /* moviedbUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = moviedbUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		3804582C308314B8007780FA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+				3804587530831685007780FA /* Kingfisher in Frameworks */,
+				38045878308316A8007780FA /* SnapKit in Frameworks */,
+			);
+		};
+		38045842308314B9007780FA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
+		3804584C308314B9007780FA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		38045826308314B8007780FA = {
+			isa = PBXGroup;
+			children = (
+				38045831308314B8007780FA /* moviedb */,
+				38045848308314B9007780FA /* moviedbTests */,
+				38045852308314B9007780FA /* moviedbUITests */,
+				38045830308314B8007780FA /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		38045830308314B8007780FA /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				3804582F308314B8007780FA /* moviedb.app */,
+				38045845308314B9007780FA /* moviedbTests.xctest */,
+				3804584F308314B9007780FA /* moviedbUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3804582E308314B8007780FA /* moviedb */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 38045856308314B9007780FA /* Build configuration list for PBXNativeTarget "moviedb" */;
+			buildPhases = (
+				3804582B308314B8007780FA /* Sources */,
+				3804582C308314B8007780FA /* Frameworks */,
+				3804582D308314B8007780FA /* Resources */,
+			);
+			buildRules = (
+			);
+			fileSystemSynchronizedGroups = (
+				38045831308314B8007780FA /* moviedb */,
+			);
+			name = moviedb;
+			packageProductDependencies = (
+				3804587430831685007780FA /* Kingfisher */,
+				38045877308316A8007780FA /* SnapKit */,
+			);
+			productName = moviedb;
+			productReference = 3804582F308314B8007780FA /* moviedb.app */;
+			productType = "com.apple.product-type.application";
+		};
+		38045844308314B9007780FA /* moviedbTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3804585B308314B9007780FA /* Build configuration list for PBXNativeTarget "moviedbTests" */;
+			buildPhases = (
+				38045841308314B9007780FA /* Sources */,
+				38045842308314B9007780FA /* Frameworks */,
+				38045843308314B9007780FA /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				38045847308314B9007780FA /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				38045848308314B9007780FA /* moviedbTests */,
+			);
+			name = moviedbTests;
+			productName = moviedbTests;
+			productReference = 38045845308314B9007780FA /* moviedbTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		3804584E308314B9007780FA /* moviedbUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3804585E308314B9007780FA /* Build configuration list for PBXNativeTarget "moviedbUITests" */;
+			buildPhases = (
+				3804584B308314B9007780FA /* Sources */,
+				3804584C308314B9007780FA /* Frameworks */,
+				3804584D308314B9007780FA /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				38045851308314B9007780FA /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				38045852308314B9007780FA /* moviedbUITests */,
+			);
+			name = moviedbUITests;
+			productName = moviedbUITests;
+			productReference = 3804584F308314B9007780FA /* moviedbUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		38045827308314B8007780FA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2710;
+				LastUpgradeCheck = 2710;
+				TargetAttributes = {
+					3804582E308314B8007780FA = {
+						CreatedOnToolsVersion = 27.1;
+					};
+					38045844308314B9007780FA = {
+						CreatedOnToolsVersion = 27.1;
+						TestTargetID = 3804582E308314B8007780FA;
+					};
+					3804584E308314B9007780FA = {
+						CreatedOnToolsVersion = 27.1;
+						TestTargetID = 3804582E308314B8007780FA;
+					};
+				};
+			};
+			buildConfigurationList = 3804582A308314B8007780FA /* Build configuration list for PBXProject "moviedb" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 38045826308314B8007780FA;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				3804587330831685007780FA /* XCRemoteSwiftPackageReference "kingfisher" */,
+				38045876308316A8007780FA /* XCRemoteSwiftPackageReference "snapkit" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 38045830308314B8007780FA /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				3804582E308314B8007780FA /* moviedb */,
+				38045844308314B9007780FA /* moviedbTests */,
+				3804584E308314B9007780FA /* moviedbUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		3804582D308314B8007780FA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+		38045843308314B9007780FA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+		3804584D308314B9007780FA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		3804582B308314B8007780FA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+		38045841308314B9007780FA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+		3804584B308314B9007780FA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		38045847308314B9007780FA /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3804582E308314B8007780FA /* moviedb */;
+			targetProxy = 38045846308314B9007780FA /* PBXContainerItemProxy */;
+		};
+		38045851308314B9007780FA /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3804582E308314B8007780FA /* moviedb */;
+			targetProxy = 38045850308314B9007780FA /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		38045857308314B9007780FA /* Debug configuration for PBXNativeTarget "moviedb" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = CA9KP7YRD3;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = moviedb/App/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.rabbanilham.moviedb;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		38045858308314B9007780FA /* Release configuration for PBXNativeTarget "moviedb" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = CA9KP7YRD3;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = moviedb/App/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.rabbanilham.moviedb;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		38045859308314B9007780FA /* Debug configuration for PBXProject "moviedb" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = CA9KP7YRD3;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		3804585A308314B9007780FA /* Release configuration for PBXProject "moviedb" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = CA9KP7YRD3;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		3804585C308314B9007780FA /* Debug configuration for PBXNativeTarget "moviedbTests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = CA9KP7YRD3;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.rabbanilham.moviedbTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/moviedb.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/moviedb";
+			};
+			name = Debug;
+		};
+		3804585D308314B9007780FA /* Release configuration for PBXNativeTarget "moviedbTests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = CA9KP7YRD3;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.rabbanilham.moviedbTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/moviedb.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/moviedb";
+			};
+			name = Release;
+		};
+		3804585F308314B9007780FA /* Debug configuration for PBXNativeTarget "moviedbUITests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = CA9KP7YRD3;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.rabbanilham.moviedbUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = moviedb;
+			};
+			name = Debug;
+		};
+		38045860308314B9007780FA /* Release configuration for PBXNativeTarget "moviedbUITests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = CA9KP7YRD3;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.rabbanilham.moviedbUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = moviedb;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3804582A308314B8007780FA /* Build configuration list for PBXProject "moviedb" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				38045859308314B9007780FA /* Debug configuration for PBXProject "moviedb" */,
+				3804585A308314B9007780FA /* Release configuration for PBXProject "moviedb" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		38045856308314B9007780FA /* Build configuration list for PBXNativeTarget "moviedb" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				38045857308314B9007780FA /* Debug configuration for PBXNativeTarget "moviedb" */,
+				38045858308314B9007780FA /* Release configuration for PBXNativeTarget "moviedb" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		3804585B308314B9007780FA /* Build configuration list for PBXNativeTarget "moviedbTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3804585C308314B9007780FA /* Debug configuration for PBXNativeTarget "moviedbTests" */,
+				3804585D308314B9007780FA /* Release configuration for PBXNativeTarget "moviedbTests" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		3804585E308314B9007780FA /* Build configuration list for PBXNativeTarget "moviedbUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3804585F308314B9007780FA /* Debug configuration for PBXNativeTarget "moviedbUITests" */,
+				38045860308314B9007780FA /* Release configuration for PBXNativeTarget "moviedbUITests" */,
+			);
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		3804587330831685007780FA /* XCRemoteSwiftPackageReference "kingfisher" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/onevcat/kingfisher";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 8.13.0;
+			};
+		};
+		38045876308316A8007780FA /* XCRemoteSwiftPackageReference "snapkit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/snapkit/snapkit";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 6.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		3804587430831685007780FA /* Kingfisher */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 3804587330831685007780FA /* XCRemoteSwiftPackageReference "kingfisher" */;
+			productName = Kingfisher;
+		};
+		38045877308316A8007780FA /* SnapKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 38045876308316A8007780FA /* XCRemoteSwiftPackageReference "snapkit" */;
+			productName = SnapKit;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 38045827308314B8007780FA /* Project object */;
+	validationLevel = 1;
+}
